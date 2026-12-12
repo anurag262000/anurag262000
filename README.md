@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anurag262000/anurag262000/main/assets/bento-dark.svg?v=42b78b2278" />
-    <img width="100%" alt="Hi, I'm Anurag, a full stack web developer. My contributions, streak, current project, a 3D city of a year of commits, my stack and top languages." src="https://raw.githubusercontent.com/anurag262000/anurag262000/main/assets/bento-light.svg?v=42b78b2278" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anurag262000/anurag262000/main/assets/bento-dark.svg?v=8c04d2c508" />
+    <img width="100%" alt="Hi, I'm Anurag, a full stack web developer. My contributions, streak, current project, a 3D city of a year of commits, my stack and top languages." src="https://raw.githubusercontent.com/anurag262000/anurag262000/main/assets/bento-light.svg?v=8c04d2c508" />
   </picture>
 </p>
 
